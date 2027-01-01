@@ -2,7 +2,7 @@
 
 เว็บแอปพลิเคชันบันทึกรายรับ-รายจ่ายส่วนบุคคล สร้างด้วย **React 19**, **Vite 8**, **TypeScript**, และ **Tailwind CSS v4** โดยใช้ **Google Sheets** (ผ่าน Google Apps Script) เป็นฐานข้อมูลส่วนตัว (Single Source of Truth) พร้อมรองรับการใช้งานแบบออฟไลน์ผ่าน `localStorage`
 
-- **Live Web App:** https://expense-tracker-six-tan-76.vercel.app/
+- **Live Web App:** https://expense-tracker-lite-flame.vercel.app/
 - **Privacy First (BYO Google Sheets):** ทุกคนสามารถใช้งานเว็บกลางร่วมกันได้โดย **ข้อมูลไม่ปะปนกัน** — เว็บจะเก็บ Web App URL ไว้เฉพาะในเบราว์เซอร์ (`localStorage`) ของแต่ละคน และบันทึกรายการลง Google Sheets ของผู้ใช้เอง 100%
 
 ---
