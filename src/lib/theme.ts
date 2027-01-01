@@ -22,7 +22,12 @@ const ThemeContext = createContext<ThemeContextValue | null>(null);
 
 export function applyTheme(theme: Theme): void {
   if (typeof document !== 'undefined') {
-    document.documentElement.classList.toggle('dark', theme === 'dark');
+    const isDark = theme === 'dark';
+    document.documentElement.classList.toggle('dark', isDark);
+    const themeMeta = document.querySelector('meta[name="theme-color"]');
+    if (themeMeta) {
+      themeMeta.setAttribute('content', isDark ? '#020617' : '#F8FAFC');
+    }
   }
 }
 

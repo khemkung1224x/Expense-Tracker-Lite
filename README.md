@@ -43,8 +43,19 @@
   - **สรุปรายปี (Annual Dashboard):** กราฟแท่งเปรียบเทียบรายรับ-รายจ่าย 12 เดือน และตารางสรุปรายปีแยกตามกระเป๋าตังได้
 - **Optimistic Updates & Undo/Redo:** อัปเดตหน้าจอทันทีที่กดบันทึก/ลบ พร้อม Rollback อัตโนมัติหากซิงก์ไม่สำเร็จ และรองรับคีย์ลัด `Ctrl/Cmd + Z` (Undo) และ `Ctrl/Cmd + Y` (Redo)
 - **Dark Mode & i18n (TH / EN):** สลับโหมดมืด/สว่าง และสลับภาษาไทย-อังกฤษได้ทันทีจากแถบนำทาง
-- **PWA Support:** ติดตั้งลงหน้าจอมือถือหรือเดสก์ท็อปได้เหมือนแอป (`public/manifest.json`)
+- **PWA Support (iOS / iPadOS / Android / Desktop):** ติดตั้งลงหน้าจอโฮมได้เหมือนแอปจริง พร้อมไอคอน PNG สำหรับ iPhone / iPad (`apple-touch-icon`), รองรับแนวตั้ง-แนวนอนบน iPadOS, Safe Area สำหรับรอยบาก/Dynamic Island และ Service Worker แคชตัวแอป
 - **Standalone HTML Export:** มีแท็บดาวน์โหลดไฟล์ `Index.html` ก้อนเดียวจบ สำหรับผู้ที่ต้องการโฮสต์หน้าเว็บไว้บน Google Apps Script โดยตรง
+
+---
+
+## วิธีติดตั้งเป็นแอปบน iOS และ iPadOS (Add to Home Screen)
+
+1. เปิดลิงก์ https://expense-tracker-lite-flame.vercel.app/ ด้วย **Safari** บน iPhone หรือ iPad
+2. แตะปุ่ม **Share (แชร์)** (ไอคอนสี่เหลี่ยมมีลูกศรชี้ขึ้น)
+3. เลื่อนลงแล้วเลือก **Add to Home Screen (เพิ่มไปยังหน้าจอโฮม)**
+4. กด **Add (เพิ่ม)** — แอป **Expense Lite** จะปรากฏบนหน้าจอโฮมพร้อมไอคอนและเปิดใช้งานแบบเต็มหน้าจอ (Standalone) ได้ทันที
+
+> **หมายเหตุ:** บน iOS/iPadOS ข้อมูล `localStorage` ของแอปที่ติดตั้งบนหน้าจอโฮมจะแยกจาก Safari ดังนั้นหลังติดตั้งแอปแล้วให้เปิดแอปจากหน้าจอโฮมแล้ววาง Web App URL ของ Google Sheet อีกครั้งเพื่อซิงก์ข้อมูลครับ
 
 ---
 

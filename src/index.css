@@ -267,7 +267,11 @@
   }
 }
 
-/* Safe area bottom padding for notched mobile devices */
+/* Safe area padding for notched iOS / iPadOS standalone PWA */
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
 .pb-safe {
   padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
 }
